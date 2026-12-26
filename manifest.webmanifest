@@ -1,0 +1,6 @@
+{
+ "name":"Mi dinerito · Solecito","short_name":"Solecito","lang":"es-MX","id":"./",
+ "start_url":"./","scope":"./","display":"standalone","background_color":"#fcf9f6","theme_color":"#702662",
+ "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}],
+ "shortcuts":[{"name":"Anotar gasto","url":"./?anotar=1","icons":[{"src":"icon-192.png","sizes":"192x192"}]}]
+}
