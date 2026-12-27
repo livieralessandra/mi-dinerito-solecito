@@ -1,2 +1,7 @@
 Mi-dinerito-*.json
 .DS_Store
+
+*.p12
+*.jks
+*.keystore
+*.idsig
